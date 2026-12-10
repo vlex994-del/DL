@@ -1,0 +1,15 @@
+{
+  "author": "chekhov",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "stories": 29,
+  "corpus_tokens": 78706,
+  "train_examples": 208,
+  "epochs": 2,
+  "optimizer_steps": 52,
+  "effective_batch": 8,
+  "learning_rate": 0.0002,
+  "max_len": 512,
+  "seed": 42,
+  "first_loss": 3.1240365505218506,
+  "last_loss": 2.6141324043273926
+}

@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "temperature": 0.8,
+  "top_p": 0.9,
+  "repetition_penalty": 1.1,
+  "max_new_tokens": 300,
+  "seed": 42,
+  "prompt": "Напиши рассказ о человеке, который опоздал на трамвай"
+}
