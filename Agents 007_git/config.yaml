@@ -1,0 +1,31 @@
+exam:
+  subject: "Теория вероятностей и математическая статистика"
+  date: "2027-01-15"          # тестовое значение
+  hours: 20
+
+topics:
+  - {name: "Условная вероятность", diff: 3, imp: 5}
+  - {name: "Формула Байеса", diff: 4, imp: 5}
+  - {name: "Случайные величины", diff: 3, imp: 4}
+  - {name: "Математическое ожидание и дисперсия", diff: 4, imp: 5}
+  - {name: "Закон больших чисел", diff: 5, imp: 3}
+
+rules:
+  max_tries: 2        # попыток на тему
+  pass_score: 4       # score >= 4 - тема пройдена
+  fail_limit: 2       # подряд проваленных тем - пересмотр плана (бонус)
+  max_iters: 30       # считает завершённые оценки, норма 5–10
+
+student:
+  level: medium       # weak | medium | strong
+  manual: false
+
+rag:
+  url: "http://localhost:6333"
+  coll: "exam_questions"
+  top_k: 3
+  embed: "nomic-embed-text"
+
+llm:
+  model: "qwen2.5:7b"   # нет модели и качать не хочешь — поменяй на "llama3.1"
+  temp: 0.2
